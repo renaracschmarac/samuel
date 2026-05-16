@@ -1,0 +1,24 @@
+# Virtual environment
+xtts-venv/
+
+# Model cache (auto-downloaded by coqui-tts)
+# ~/.cache/tts/ is managed by coqui-tts — don't commit
+
+# Temporary output files
+/tmp/
+*.wav
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
